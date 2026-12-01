@@ -1,0 +1,15 @@
+# Dependências e build
+node_modules/
+dist/
+
+# Segredos e configurações locais (NUNCA versionar)
+.env
+.env.*
+!.env.example
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.vercel/
+*.log
